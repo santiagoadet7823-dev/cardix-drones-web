@@ -1,4 +1,4 @@
 ﻿# Cardix Drones (web)
 
 Web compilada, publicada con GitHub Pages. No se edita a mano: se regenera con
-`infra/web/publicar.ps1` desde el repositorio privado (commit d561688).
+`infra/web/publicar.ps1` desde el repositorio privado (commit 7ce76a0).
