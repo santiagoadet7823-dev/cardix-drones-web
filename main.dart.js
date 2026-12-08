@@ -42674,7 +42674,7 @@ break
 case 3:s=5
 return A.l(A.aWX(A.b([B.a6z,B.a6A],t.UW)),$async$Jc)
 case 5:case 4:s=6
-return A.l(A.bst("https://pubs-formatting-expensive-emperor.trycloudflare.com","https://santiagoadet7823-dev.github.io/cardix-drones-web/app/servidor.json"),$async$Jc)
+return A.l(A.bst("https://pty-backing-immigration-varieties.trycloudflare.com","https://santiagoadet7823-dev.github.io/cardix-drones-web/app/servidor.json"),$async$Jc)
 case 6:q=b
 s=7
 return A.l(A.aWI(new A.Mo(new A.abv("sb-cardix-auth-token"),!0,null,!0,!0,null,B.uV),"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xlIjoiYW5vbiIsImlzcyI6InN1cGFiYXNlIiwiaWF0IjoxNzk1NDcwOTYyLCJleHAiOjE5NTMxNTA5NjJ9.sdKvBn7-03Gk4xcQAWeb6O_vkH9CMoem0E4-asDwTGE",q),$async$Jc)
