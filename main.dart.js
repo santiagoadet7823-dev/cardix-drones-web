@@ -45208,7 +45208,7 @@ break
 case 3:s=5
 return A.k(A.b2j(A.a([B.a8n,B.a8o],t.UW)),$async$KV)
 case 5:case 4:s=6
-return A.k(A.bDS("https://cure-mineral-exist-tract.trycloudflare.com","https://santiagoadet7823-dev.github.io/cardix-drones-web/app/servidor.json"),$async$KV)
+return A.k(A.bDS("https://organ-blackberry-pray-gratuit.trycloudflare.com","https://santiagoadet7823-dev.github.io/cardix-drones-web/app/servidor.json"),$async$KV)
 case 6:q=b
 s=7
 return A.k(A.b24(new A.Ob(new A.aeE("sb-cardix-auth-token"),!0,null,!0,!0,null,B.vp),"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xlIjoiYW5vbiIsImlzcyI6InN1cGFiYXNlIiwiaWF0IjoxNzk1NDcwOTYyLCJleHAiOjE5NTMxNTA5NjJ9.sdKvBn7-03Gk4xcQAWeb6O_vkH9CMoem0E4-asDwTGE",q),$async$KV)
