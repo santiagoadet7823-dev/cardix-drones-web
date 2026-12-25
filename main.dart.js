@@ -48411,7 +48411,7 @@ break
 case 3:s=5
 return A.k(A.baG(A.a([B.aat,B.aau],t.UW)),$async$Nd)
 case 5:case 4:s=6
-return A.k(A.bRj("https://organ-blackberry-pray-gratuit.trycloudflare.com","https://santiagoadet7823-dev.github.io/cardix-drones-web/app/servidor.json"),$async$Nd)
+return A.k(A.bRj("https://secretary-west-railway-stay.trycloudflare.com","https://santiagoadet7823-dev.github.io/cardix-drones-web/app/servidor.json"),$async$Nd)
 case 6:q=b
 s=7
 return A.k(A.bar(new A.QG(new A.aiU("sb-cardix-auth-token"),!0,null,!0,!0,null,B.wo),"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xlIjoiYW5vbiIsImlzcyI6InN1cGFiYXNlIiwiaWF0IjoxNzk1NDcwOTYyLCJleHAiOjE5NTMxNTA5NjJ9.sdKvBn7-03Gk4xcQAWeb6O_vkH9CMoem0E4-asDwTGE",q),$async$Nd)
